@@ -29,3 +29,9 @@ Copyright (c) 2010-2021 Leandro Nini
 API documentation available online at
 
 https://libsidplayfp.github.io/libsidplayfp/
+
+***
+
+## Wiki pages
+
+[[Reference links|Links]] 
