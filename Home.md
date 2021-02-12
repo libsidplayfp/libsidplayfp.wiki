@@ -34,4 +34,6 @@ https://libsidplayfp.github.io/libsidplayfp/
 
 ## Wiki pages
 
-[[Reference links|Links]] 
+[[Reference links|Links]]
+
+[[How to run the VICE testsuite|VICE testsuite]]
