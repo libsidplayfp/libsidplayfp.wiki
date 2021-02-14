@@ -47,6 +47,7 @@ Combined waveforms
 * /MUSICIANS/M/Mixer/Dawn.sid
 * /MUSICIANS/W/Wacek/Drop_it.sid
 * /MUSICIANS/T/Tel_Jeroen/Digi-Piece_for_Telecomsoft.sid
+* /MUSICIANS/M/Mueller_Markus/Mechanicus.sid
 ---
 Misc filter combinations
 * /MUSICIANS/C/Cane/Accord.sid    - Low+High, Res. F
@@ -82,7 +83,9 @@ Tunes that pushes the 8580 filter
 * /MUSICIANS/C/Crowley_Owen/Croaker.sid (at 0:18)
 * /MUSICIANS/J/Jammer/Drum_Fool.sid (at 0:00)
 * /MUSICIANS/L/Linus/64_Forever.sid
+* /MUSICIANS/P/Pater_Pi/Stille.sid
 ---
 Tunes that pushes the 6581 filter
 * /MUSICIANS/G/Galway_Martin/Wizball.sid
 * /MUSICIANS/T/Tel_Jeroen/Myth.sid#3
+* /MUSICIANS/0-9/4-Mat/Filter.sid
