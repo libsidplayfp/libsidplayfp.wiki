@@ -59,7 +59,6 @@ Misc filter combinations
 * /MUSICIANS/C/Cane/True-Rule.sid - Low+Band+High, Res. F
 ---
 Envelope wrapping
----
 * /MUSICIANS/R/Rousseau_Marcus/Cloudless_Rain.sid
 * /MUSICIANS/L/LMan/Boombox_Alley.sid
 ---
