@@ -84,4 +84,5 @@ Tunes that pushes the 8580 filter
 * /MUSICIANS/L/Linus/64_Forever.sid
 ---
 Tunes that pushes the 6581 filter
-/MUSICIANS/G/Galway_Martin/Wizball.sid
+* /MUSICIANS/G/Galway_Martin/Wizball.sid
+* /MUSICIANS/T/Tel_Jeroen/Myth.sid#3
