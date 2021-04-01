@@ -30,6 +30,11 @@ API documentation available online at
 
 https://libsidplayfp.github.io/libsidplayfp/
 
+-----------------------------------------------------------------------------
+
+**NOTE**: the git repository contains submodules,
+          clone with the --recurse-submodules option
+
 ***
 
 ## Wiki pages
@@ -37,3 +42,5 @@ https://libsidplayfp.github.io/libsidplayfp/
 [[Reference links|Links]]
 
 [[How to run the VICE testsuite|VICE testsuite]]
+
+[SID reverse engineered](https://github.com/libsidplayfp/SID_schematics/wiki)
