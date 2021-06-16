@@ -16,7 +16,7 @@ Bootstrap, configure and build the project:
 
     autoreconf -vfi
 
-    ./configure --enable-testsuite=<_workdir_>/VICE-testprogs/
+    ./configure --enable-testsuite=<workdir>/VICE-testprogs/
     make
 
 *NOTE: Make sure you add the trailing path separator to the testsuite path*
@@ -34,3 +34,5 @@ The _test_ program supports the following arguments to set the desired chip mode
     --sid <old|new>
     --cia <old|new>
     --vic <pal|ntsc|oldntsc>
+
+*NOTE: when not using the --sid option the emulation is run without any SID chip.
