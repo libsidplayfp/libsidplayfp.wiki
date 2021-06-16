@@ -35,4 +35,4 @@ The _test_ program supports the following arguments to set the desired chip mode
     --cia <old|new>
     --vic <pal|ntsc|oldntsc>
 
-*NOTE: when not using the --sid option the emulation is run without any SID chip.
+*NOTE: when not using the --sid option the emulation is run without any SID chip*
