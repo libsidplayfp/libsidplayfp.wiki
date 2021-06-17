@@ -43,4 +43,6 @@ https://libsidplayfp.github.io/libsidplayfp/
 
 [[How to run the VICE testsuite|VICE testsuite]]
 
+[[Interesting SID tunes]]
+
 [SID reverse engineered](https://github.com/libsidplayfp/SID_schematics/wiki)
