@@ -70,7 +70,7 @@ Phasing effect
 Opens top/bottom border when starting via init adress
 * /MUSICIANS/G/Groepaz/Aurora_Remix.sid
 ---
-Tunes that pushes the 8580 filter
+Tunes that push the 8580 filter
 * /MUSICIANS/G/Griff/Woodbox.sid
 * /MUSICIANS/A/Alien_WOW/Freak_Show.sid
 * /MUSICIANS/A/Alien_WOW/Evidence.sid
@@ -85,7 +85,7 @@ Tunes that pushes the 8580 filter
 * /MUSICIANS/L/Linus/64_Forever.sid
 * /MUSICIANS/P/Pater_Pi/Stille.sid
 ---
-Tunes that pushes the 6581 filter
+Tunes that push the 6581 filter
 * /MUSICIANS/G/Galway_Martin/Wizball.sid
 * /MUSICIANS/T/Tel_Jeroen/Myth.sid#3
 * /MUSICIANS/0-9/4-Mat/Filter.sid
