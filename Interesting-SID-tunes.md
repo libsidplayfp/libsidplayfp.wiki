@@ -48,6 +48,8 @@ Combined waveforms
 * /MUSICIANS/W/Wacek/Drop_it.sid
 * /MUSICIANS/T/Tel_Jeroen/Digi-Piece_for_Telecomsoft.sid
 * /MUSICIANS/M/Mueller_Markus/Mechanicus.sid
+* /MUSICIANS/B/Bjerregaard_Johannes/Billie_Jean.sid (all waveforms)
+* /MUSICIANS/H/Huelsbeck_Chris/Hollywood_Poker_Pro.sid (noise+triangle)
 ---
 Misc filter combinations
 * /MUSICIANS/C/Cane/Accord.sid    - Low+High, Res. F
