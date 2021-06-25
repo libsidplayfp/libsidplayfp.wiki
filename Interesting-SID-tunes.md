@@ -1,13 +1,44 @@
-Read OSC3 and replay the samples through digis to produce a delay effect
+Read $d41b (OSC3) and replay the samples through digis to produce a delay effect
 * /MUSICIANS/T/Tjelta_Geir/Echoes.sid
+
+Karplus-Strong
+* /MUSICIANS/M/Mixer/Soundcheck.sid
+* /MUSICIANS/M/Mixer/Synthesis.sid
 ---
 Play samples on the 8580, needs digiboost
 * /MUSICIANS/T/Taxim/A_Little_Tune.sid
 ---
-Use samples
+Various sample techniques
+
+freq modulation(FM) based:
+* /MUSICIANS/L/LMan/Vortex.sid
+* /MUSICIANS/M/Mahoney/Monophono.sid
+* /MUSICIANS/M/Mixer/Vicious_SID_2-15638Hz.sid
+
+Mahoney's >4bit D418 approach: 
 * /MUSICIANS/M/Mahoney/Kapla_Caves.sid
-* /DEMOS/UNKNOWN/Polly_Rock.sid
+* /MUSICIANS/M/Mahoney/Musik_Run_Stop.sid
+
+pulse width modulation (PWM) based: 
 * /MUSICIANS/S/Swallow/Wonderland_XII-Digi_part_1.sid
+* /MUSICIANS/S/Swallow/Spasmolytic_part_2.sid
+
+PWM on 2 voices: 
+* /MUSICIANS/B/Beyond_Reproach/Super_Carling_the_Spider_credits.sid
+
+waveform toggling: Ice_Guys.sid, 
+* /MUSICIANS/M/Magnar/Wonderland_XIII_tune_1.sid
+
+mixed (D418/FM): 
+* /MUSICIANS/M/Mahoney/Storebror.sid
+
+mixed (FM/PWM): 
+* /MUSICIANS/M/Magnar/Comaland_tune_3.sid 
+* /MUSICIANS/S/Swallow/Fantasmolytic_tune_2.sid
+
+others
+* /GAMES/S-Z/Slapshot.sid
+* /DEMOS/UNKNOWN/Polly_Rock.sid
 * /MUSICIANS/F/Fanta/Fanta_in_Space.sid
 * /MUSICIANS/M/Mueller_Markus/Mechanicus.sid
 * /MUSICIANS/P/Pedersen_Inge/Sagyrs_Digicastle.sid
@@ -32,7 +63,7 @@ Use undocumented opcodes
 * /MUSICIANS/G/Griff/Clique_Baby.sid (dcp)
 * /MUSICIANS/C/Crowther_Antony/Axelf.sid (anc)
 ---
-Reads from $d41c
+Reads from $d41c (ENV3)
 * /MUSICIANS/C/Clansey_Paul/Alien.sid
 ---
 Combined waveforms
@@ -68,6 +99,10 @@ Envelope wrapping
 Phasing effect
 * /MUSICIANS/T/Tron_Beekveld_Erwin/Hawaiian_Punch.sid
 */MUSICIANS/J/Jammer/Galaxy_Bounce_Tomb_Raider_Mix.sid
+---
+chorus effect
+* /MUSICIANS/S/SounDemoN/Church_of_64.sid
+* /MUSICIANS/M/Mixer/Vicious_SID_2-Carmina_Burana.sid
 ---
 Opens top/bottom border when starting via init adress
 * /MUSICIANS/G/Groepaz/Aurora_Remix.sid
