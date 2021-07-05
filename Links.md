@@ -112,4 +112,4 @@ jsSID, JavaScript SID soundchip emulator and player
 https://github.com/hermitsoft/jsSID/ [Dead link]
 
 WebSid, WebAudio plugin of Tiny'R'Sid  
-https://github.com/wothke/websid/
+https://bitbucket.org/wothke/websid
