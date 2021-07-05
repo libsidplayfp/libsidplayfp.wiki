@@ -1,7 +1,7 @@
 Read $d41b (OSC3) and replay the samples through digis to produce a delay effect
 * /MUSICIANS/T/Tjelta_Geir/Echoes.sid
 
-Karplus-Strong
+Use Karplus-Strong string synthesis
 * /MUSICIANS/M/Mixer/Soundcheck.sid
 * /MUSICIANS/M/Mixer/Synthesis.sid
 ---
@@ -46,7 +46,7 @@ others
 * /MUSICIANS/R/Rayden/Boot_Zak_v2.sid
 * /MUSICIANS/M/Mixer/Vicious_SID_2-15638Hz.sid
 ---
-Use waveform $0
+Use waveform $0 (see [VICE bug #290](https://sourceforge.net/p/vice-emu/bugs/290/))
 * /MUSICIANS/H/Hatlelid_Kris/Grand_Prix_Circuit.sid#2
 * /games/s-z/Scruples.sid
 * /MUSICIANS/P/PVCF/Thomkat_with_Strange_End.sid
@@ -57,11 +57,11 @@ Use testbit-noise
 * /MUSICIANS/J/JCH/Wizax_demo.sid  
 ---
 Use undocumented opcodes
-* /MUSICIANS/F/Fanta/Artefacts.sid (sbx)
-* /MUSICIANS/M/Mixer/Vicious_SID_2-15638Hz.sid (sax)
-* /MUSICIANS/S/Swallow/Spasmolytic_part_6.sid (slo)
-* /MUSICIANS/G/Griff/Clique_Baby.sid (dcp)
-* /MUSICIANS/C/Crowther_Antony/Axelf.sid (anc)
+* /MUSICIANS/F/Fanta/Artefacts.sid (SBX)
+* /MUSICIANS/M/Mixer/Vicious_SID_2-15638Hz.sid (SAX)
+* /MUSICIANS/S/Swallow/Spasmolytic_part_6.sid (SLO)
+* /MUSICIANS/G/Griff/Clique_Baby.sid (DCP)
+* /MUSICIANS/C/Crowther_Antony/Axelf.sid (ANC)
 ---
 Reads from $d41c (ENV3)
 * /MUSICIANS/C/Clansey_Paul/Alien.sid
@@ -100,7 +100,7 @@ Phasing effect
 * /MUSICIANS/T/Tron_Beekveld_Erwin/Hawaiian_Punch.sid
 */MUSICIANS/J/Jammer/Galaxy_Bounce_Tomb_Raider_Mix.sid
 ---
-chorus effect
+Chorus effect
 * /MUSICIANS/S/SounDemoN/Church_of_64.sid
 * /MUSICIANS/M/Mixer/Vicious_SID_2-Carmina_Burana.sid
 ---
