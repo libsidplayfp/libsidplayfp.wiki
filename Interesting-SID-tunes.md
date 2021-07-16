@@ -26,8 +26,9 @@ pulse width modulation (PWM) based:
 PWM on 2 voices: 
 * /MUSICIANS/B/Beyond_Reproach/Super_Carling_the_Spider_credits.sid
 
-waveform toggling: Ice_Guys.sid, 
+waveform toggling:
 * /MUSICIANS/M/Magnar/Wonderland_XIII_tune_1.sid
+* /MUSICIANS/D/Deutsch_Matthias/Ice_Guys.sid
 
 mixed (D418/FM): 
 * /MUSICIANS/M/Mahoney/Storebror.sid
