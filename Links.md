@@ -94,8 +94,8 @@ http://www.tnsp.org/xmms-sid.php
 xsidplay2  
 http://sourceforge.net/projects/xsidplay2/
 
-XMPlay SID plugin  
-http://dhost.info/pieknyman [Dead link]
+XMPlay SID plugin    
+https://github.com/KelticDanor/xmp-SIDex
 
 Sidplay/w (uses an old version)  
 http://csdb.dk/release/?id=103781
