@@ -66,6 +66,11 @@ https://github.com/BigEd/breaks
 perfect6502 - transistor level MOS 6502 CPU emulator  
 https://github.com/mist64/perfect6502
 
+# MOS 6526 related
+
+A Software Model of the CIA6526  
+http://ist.uwaterloo.ca/~schepers/MJK/cia6526.html
+
 # C64 related
 
 Drean info  
