@@ -4,6 +4,7 @@ Read $d41b (OSC3) and replay the samples through digis to produce a delay effect
 Use Karplus-Strong string synthesis
 * /MUSICIANS/M/Mixer/Soundcheck.sid
 * /MUSICIANS/M/Mixer/Synthesis.sid
+* /MUSICIANS/A/ATOO/GBK-Test.sid
 ---
 Play samples on the 8580, needs digiboost
 * /MUSICIANS/T/Taxim/A_Little_Tune.sid
@@ -99,7 +100,7 @@ Envelope wrapping
 ---
 Phasing effect
 * /MUSICIANS/T/Tron_Beekveld_Erwin/Hawaiian_Punch.sid
-*/MUSICIANS/J/Jammer/Galaxy_Bounce_Tomb_Raider_Mix.sid
+* /MUSICIANS/J/Jammer/Galaxy_Bounce_Tomb_Raider_Mix.sid
 ---
 Chorus effect
 * /MUSICIANS/S/SounDemoN/Church_of_64.sid
