@@ -32,7 +32,7 @@ To run a single test use the _test_ program:
 The _test_ program supports the following arguments to set the desired chip models:
 
     --sid <old|new>
-    --cia <old|new>
-    --vic <pal|ntsc|oldntsc>
+    --cia <old|new|4485>
+    --vic <pal|ntsc|oldntsc|drean>
 
 *NOTE: when not using the --sid option the emulation is run without any SID chip*
