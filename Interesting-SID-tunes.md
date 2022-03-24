@@ -20,6 +20,9 @@ Mahoney's >4bit D418 approach:
 * /MUSICIANS/M/Mahoney/Kapla_Caves.sid
 * /MUSICIANS/M/Mahoney/Musik_Run_Stop.sid
 
+another unspecified D418 method:
+* /MUSICIANS/W/Warner_Silas/Space_Taxi.sid
+
 pulse width modulation (PWM) based: 
 * /MUSICIANS/S/Swallow/Wonderland_XII-Digi_part_1.sid
 * /MUSICIANS/S/Swallow/Spasmolytic_part_2.sid
