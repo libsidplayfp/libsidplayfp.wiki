@@ -1,5 +1,8 @@
 # SID related
 
+ReSID filter distortion simulation  
+https://bel.fi/alankila/c64-sw/index-cpp.html
+
 New research on the SID ADSR  
 http://ploguechipsounds.blogspot.com/2010/11/new-research-on-sid-adsr.html
 
