@@ -48,6 +48,9 @@ http://hacks.slashdirt.org/hw/exsid/
 Understanding the SID  
 http://forum.6502.org/viewtopic.php?f=8&t=4150
 
+Official reSID repo  
+https://github.com/daglem/reSID
+
 # MOS 6510/6502 related
 
 Visual Transistor-level Simulation of the 6502 CPU  
