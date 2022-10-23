@@ -108,8 +108,11 @@ http://sourceforge.net/projects/xsidplay2/
 XMPlay SID plugin    
 https://github.com/KelticDanor/xmp-SIDex
 
-Sidplay/w (uses an old version)  
-http://csdb.dk/release/?id=103781
+Sidplay
+https://github.com/IngeHP/Sidplay3
+
+sidplaywx
+https://github.com/bytespiller/sidplaywx
 
 # Misc.
 
