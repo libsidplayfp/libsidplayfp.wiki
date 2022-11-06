@@ -75,7 +75,7 @@ Combined waveforms
 * /MUSICIANS/J/Jammer/Not_A_Jazz.sid
 * /MUSICIANS/D/Dunn_David/P_C_Fuzz.sid
 * /MUSICIANS/R/Radiantx/Into_the_Chambers_of_Dracula.sid
-* /MUSICIANS/H/Hubbard_Rob/Kentilla.sid
+* /MUSICIANS/H/Hubbard_Rob/Kentilla.sid (triangle+pulse)
 * /MUSICIANS/M/MC/Convincing.sid
 * /MUSICIANS/D/Dunn_David/Flight_Path_737.sid
 * /MUSICIANS/A/Anvil/Their_Board.sid
@@ -86,6 +86,10 @@ Combined waveforms
 * /MUSICIANS/M/Mueller_Markus/Mechanicus.sid
 * /MUSICIANS/B/Bjerregaard_Johannes/Billie_Jean.sid (all waveforms)
 * /MUSICIANS/H/Huelsbeck_Chris/Hollywood_Poker_Pro.sid (noise+triangle)
+* /MUSICIANS/M/Mixer/Dawn.sid (saw+pulse)
+* /MUSICIANS/N/Nata/Adc.sid (triangle+saw)
+* /MUSICIANS/P/Psylicium/Zebra_Jam.sid (triangle+saw+pulse)
+* /MUSICIANS/J/JCH/Skaermtrolden_Hugo.sid
 ---
 Misc filter combinations
 * /MUSICIANS/C/Cane/Accord.sid    - Low+High, Res. F
