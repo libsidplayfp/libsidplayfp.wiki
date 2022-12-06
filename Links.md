@@ -77,6 +77,9 @@ https://github.com/mist64/perfect6502
 A Software Model of the CIA6526  
 http://ist.uwaterloo.ca/~schepers/MJK/cia6526.html
 
+8521 dissection  
+http://forum.6502.org/viewtopic.php?f=4&t=7418
+
 # C64 related
 
 Drean info  
