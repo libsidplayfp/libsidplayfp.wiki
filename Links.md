@@ -1,7 +1,7 @@
 # SID related
 
 ReSID filter distortion simulation  
-https://bel.fi/alankila/c64-sw/index-cpp.html
+https://bel.fi/alankila/c64-sw/index-cpp.html [Dead link]
 
 New research on the SID ADSR  
 http://ploguechipsounds.blogspot.com/2010/11/new-research-on-sid-adsr.html
@@ -93,6 +93,9 @@ https://bitbucket.org/piciji/denise/
 
 Bizhawk emulator  
 https://github.com/TASVideos/BizHawk/tree/master/src/BizHawk.Emulation.Cores/Computers/Commodore64
+
+hoxs64 emulator  
+https://github.com/davidhorrocks/hoxs64
 
 # Other software using libsidplayfp
 
