@@ -72,20 +72,21 @@ Reads from $d41c (ENV3)
 * /MUSICIANS/C/Clansey_Paul/Alien.sid
 ---
 Combined waveforms
+* /MUSICIANS/N/Nata/Adc.sid (triangle+saw)
 * /MUSICIANS/D/Dunn_David/P_C_Fuzz.sid (pulse+triangle)
-* /MUSICIANS/R/Radiantx/Into_the_Chambers_of_Dracula.sid (pulse+saw)
 * /MUSICIANS/H/Hubbard_Rob/Kentilla.sid (triangle+pulse)
 * /MUSICIANS/M/MC/Convincing.sid (pulse+triangle)
 * /MUSICIANS/D/Dunn_David/Flight_Path_737.sid (pulse+triangle)
 * /MUSICIANS/A/Anvil/Their_Board.sid (pulse+triangle)
-* /MUSICIANS/M/Mixer/Dawn.sid (saw+pulse)
+* /MUSICIANS/C/Cooksey_Mark/Storm_Warrior.sid (triangle+pulse)
 * /MUSICIANS/W/Wacek/Drop_it.sid (pulse+triangle)
 * /MUSICIANS/T/Tel_Jeroen/Digi-Piece_for_Telecomsoft.sid (pulse+triangle)
 * /MUSICIANS/M/Mueller_Markus/Mechanicus.sid (pulse+triangle)
-* /MUSICIANS/B/Bjerregaard_Johannes/Billie_Jean.sid (all waveforms)
+* /MUSICIANS/R/Radiantx/Into_the_Chambers_of_Dracula.sid (pulse+saw)
+* /MUSICIANS/M/Mixer/Dawn.sid (saw+pulse)
 * /MUSICIANS/H/Huelsbeck_Chris/Hollywood_Poker_Pro.sid (noise+triangle)
-* /MUSICIANS/N/Nata/Adc.sid (triangle+saw)
 * /MUSICIANS/P/Psylicium/Zebra_Jam.sid (triangle+saw+pulse)
+* /MUSICIANS/B/Bjerregaard_Johannes/Billie_Jean.sid (all waveforms)
 ---
 Misc filter combinations
 * /MUSICIANS/C/Cane/Accord.sid    - Low+High, Res. F
