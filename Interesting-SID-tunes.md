@@ -132,3 +132,7 @@ Tunes that push the 6581 filter
 * /MUSICIANS/G/Galway_Martin/Wizball.sid
 * /MUSICIANS/T/Tel_Jeroen/Myth.sid#3
 * /MUSICIANS/0-9/4-Mat/Filter.sid
+---
+Oscillator leakage
+* /MUSICIANS/H/Honey/Experiment_2-Thema.sid (1:52)
+* /MUSICIANS/H/Hubbard_Rob/Commando.sid (3:31) 
