@@ -87,6 +87,7 @@ Combined waveforms
 * /MUSICIANS/H/Huelsbeck_Chris/Hollywood_Poker_Pro.sid (noise+triangle)
 * /MUSICIANS/P/Psylicium/Zebra_Jam.sid (triangle+saw+pulse)
 * /MUSICIANS/B/Bjerregaard_Johannes/Billie_Jean.sid (all waveforms)
+* /MUSICIANS/M/Mythus/Devotion.sid (requires strong CW)
 ---
 Misc filter combinations
 * /MUSICIANS/C/Cane/Accord.sid    - Low+High, Res. F
