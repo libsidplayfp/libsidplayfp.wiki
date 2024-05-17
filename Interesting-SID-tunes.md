@@ -87,7 +87,8 @@ Combined waveforms
 * /MUSICIANS/H/Huelsbeck_Chris/Hollywood_Poker_Pro.sid (noise+triangle)
 * /MUSICIANS/P/Psylicium/Zebra_Jam.sid (triangle+saw+pulse)
 * /MUSICIANS/B/Bjerregaard_Johannes/Billie_Jean.sid (all waveforms)
-* /MUSICIANS/M/Mythus/Devotion.sid (requires strong CW)
+* /MUSICIANS/M/Mythus/Devotion.sid (triangle+saw)
+* /MUSICIANS/P/Psych858o/Funky_Witch.sid (triangle+pulse)
 ---
 Misc filter combinations
 * /MUSICIANS/C/Cane/Accord.sid    - Low+High, Res. F
@@ -137,3 +138,5 @@ Tunes that push the 6581 filter
 Oscillator leakage
 * /MUSICIANS/H/Honey/Experiment_2-Thema.sid (1:52)
 * /MUSICIANS/H/Hubbard_Rob/Commando.sid (3:31) 
+* /MUSICIANS/C/Cadaver/Metal_Warrior_2.sid (3:20)
+* /MUSICIANS/T/Tel_Jeroen/Skypeople.sid (2:20)
