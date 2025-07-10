@@ -129,6 +129,8 @@ Tunes that push the 8580 filter
 * /MUSICIANS/J/Jammer/Drum_Fool.sid (at 0:00)
 * /MUSICIANS/L/Linus/64_Forever.sid
 * /MUSICIANS/P/Pater_Pi/Stille.sid
+* /MUSICIANS/J/Jammer/Yet_Bigger_Beat_2SID.sid
+* /MUSICIANS/P/Psych858o/90_Seconds.sid (at 0:07)
 ---
 Tunes that push the 6581 filter
 * /MUSICIANS/G/Galway_Martin/Wizball.sid
