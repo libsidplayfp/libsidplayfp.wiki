@@ -142,3 +142,5 @@ Oscillator leakage
 * /MUSICIANS/H/Hubbard_Rob/Commando.sid (3:31) 
 * /MUSICIANS/C/Cadaver/Metal_Warrior_2.sid (3:20)
 * /MUSICIANS/T/Tel_Jeroen/Skypeople.sid (2:20)
+---
+See also the [vsid tests](https://github.com/libsidplayfp/VICE-testprogs/tree/master/vsid) from the VICE testsuite
